@@ -1,32 +1,11 @@
-# Modular Resume 😙
+## Multilingual Support 🌍
 
-## What is it? 🤨
+This fork extends the original template with single-file multilingual macros (`\setlang{<code >}{<text>}`) in `components/commonheader.sty`, allowing parallel maintenance of **Portuguese (`pt`)**, **English (`en`)**, and any additional languages without duplicating component files.
 
-This modular is a component-based Latex template optimized for people who need multiple versions of their resumes.
+### Building Specific Language Versions (LuaLaTeX)
 
-👀 Check out [an example](/resume-general/Peter_Zhang_Resume.pdf) of the default resume
+Set `\providecommand{\lang}{pt}` in your main `.tex` file or override `\lang` directly from the CLI:
 
-🛠 An [example](../cv/cv-academic/Peter_Zhang_Resume.pdf) of how to modify the default template
-
-🍃 Get it on [OverLeaf](https://www.overleaf.com/latex/templates/modular-resume/kyghjmzkfzwb)
-
-👇 Why you should get it
-
-Some advantages over your run-of-the-mill template include:
-
-- **Modular**: Easily make multiple versions of your resume by important different components.
-- **Design**: A modern look with pretty emojis. 😌
-- **Dense**: Adjustable, compact structure lets you pack as much content as your heart desires.
-- **Adaptable**: Sections are customizable to your needs. Add your own custom "volunteering" or "interests" section.
-- **Hyperlinks**: Links to your social medias and external sites.
-- **Parsing**: ATS-friendly formatting will save you time from manually fixing errors.
-
-## How do I use it? 🤔
-
-Either use it directly on [OverLeaf](https://www.overleaf.com/latex/templates/modular-resume/kyghjmzkfzwb) (easiest) or clone this repo. Be sure to use **LuaLaTeX** if you plan on using the emojis. Otherwise, you can take them out and use any Latex typesetting system. To set it up for yourself, add your background, skills, experiences, projects, education, and awards to separate `.tex` files in the `components` folder. Make a folder for your resume in the root directory and compile! If you move around the main file, be sure to update the file paths.
-
-Want to make a new version or fix a bug? Please fork the repo or make a pull-request!
-
-## Have a question? 🙋‍♂️
-
-Feel free to reach out to me on [Facebook](https://www.facebook.com/petejzh/) or at [petez@berkeley.edu](mailto:petez@berkeley.edu) for questions!
+```bash
+lualatex -jobname=resume_pt "\def\lang{pt}\input{main.tex}"
+lualatex -jobname=resume_en "\def\lang{en}\input{main.tex}"

@@ -1,0 +1,31 @@
+\providecommand{\lang}{pt} % change to en for the english version
+
+\documentclass[11pt]{article}
+
+\usepackage{../components/commonheader}
+
+\begin{document}
+
+\subimport{../components/}{background.tex}
+
+\resumesection{\emoji{books} \setlang{pt}{Educação}\setlang{en}{Education}}
+\subimport{../components/education/}{secundario.tex}
+\subimport{../components/education/}{licenciatura_uc}
+\resumesection{\emoji{briefcase} \setlang{pt}{Experiência}\setlang{en}{Experience}}
+\subimport{../components/experiences/}{uber-eats.tex}
+\subimport{../components/experiences/}{aws.tex}
+\subimport{../components/experiences/}{cega.tex}
+\subimport{../components/experiences/}{voyager.tex}
+\subimport{../components/experiences/}{nci.tex}
+
+\resumesection{\emoji{wrench} \setlang{pt}{Projetos}\setlang{en}{Projects}}
+\subimport{../components/projects/}{debate.tex}
+\subimport{../components/projects/}{covid.tex}
+
+\resumesection{\emoji{hand-with-fingers-splayed} \setlang{pt}{Competências}\setlang{en}{Skills}}
+\subimport{../components/}{skills.tex}
+
+%\resumesection{\emoji{trophy} \setlang{pt}{Prémios}\setlang{en}{Awards}}
+%\subimport{../components/awards/}{awards-gen.tex}
+
+\end{document}
