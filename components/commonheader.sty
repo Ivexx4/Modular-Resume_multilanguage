@@ -9,6 +9,25 @@
 \usepackage{emoji}
 \usepackage{fontawesome5}
 \usepackage{xcolor}
+\usepackage{etoolbox}
+
+% --- Multilanguage -----------------------------------------------------------
+% \lang is set in the main .tex (or via CLI: \def\lang{en}\input{...}).
+% \setlang{<code>}{<text>} prints <text> only when <code> equals \lang, so
+% several languages can live side by side in the same component file, e.g.
+%   \setlang{pt}{Educação}\setlang{en}{Education}
+\providecommand{\lang}{pt}
+\newcommand{\setlang}[2]{\ifdefstring{\lang}{#1}{#2}{}}
+% -----------------------------------------------------------------------------
+
+% --- Certifications: one file per certificate --------------------------------
+% Each certificate file contains a single \certitem[<extra info>]{<name>}.
+% Inside a certlist environment the items are printed as a comma-separated list.
+\newcounter{certn}
+\newenvironment{certlist}{\noindent\setcounter{certn}{0}}{\par}
+\newcommand{\certitem}[2][]{%
+  \ifnum\value{certn}>0 \unskip,\fi\ #2\ifblank{#1}{}{\ (#1)}\stepcounter{certn}}
+% -----------------------------------------------------------------------------
 
 \setemojifont{Apple Color Emoji}
 
