@@ -1,0 +1,11 @@
+\textbf{%
+  \setlang{pt}{Avaliação Comparativa de LLMs em Resposta a Perguntas (AMALIA vs. Llama 3.1 8B, com RAG)}%
+  \setlang{en}{Comparative Evaluation of LLMs in Question Answering (AMALIA vs. Llama 3.1 8B, with RAG)}%
+} \hfill \href{https://github.com/Ivexx4/pln-qa-amalia-llama}{GitHub} \par
+\textit{Python, Ollama, Llama 3.1, ChromaDB, BERTScore, scikit-learn} \par
+\begin{itemize}
+  \item \setlang{pt}{Pipeline modular de resposta a perguntas (453 questões) com geração, julgamento automático (Qwen 2.5 7B) e pontuação em fases retomáveis, com manifesto de proveniência (hashes de dados, modelos, prompts e dependências).}%
+        \setlang{en}{Modular question-answering pipeline (453 questions) with generation, automatic judging (Qwen 2.5 7B) and scoring in resumable phases, backed by a provenance manifest (hashes of data, models, prompts and dependencies).}
+  \item \setlang{pt}{Extensão com RAG: base vetorial externa em ChromaDB com embeddings bge-m3 e variação de parâmetros com seleção apenas no treino; avaliação lexical e semântica (EM, Contains, ROUGE-L, BERTScore com codificador português Albertina) e testes de McNemar, Wilcoxon e IC bootstrap.}%
+        \setlang{en}{RAG extension: external vector store in ChromaDB with bge-m3 embeddings and parameter variation with training-only selection; lexical and semantic evaluation (EM, Contains, ROUGE-L, BERTScore with the Portuguese Albertina encoder) plus McNemar, Wilcoxon and bootstrap CI tests.}
+\end{itemize}
