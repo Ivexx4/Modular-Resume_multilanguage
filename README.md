@@ -11,9 +11,11 @@ This fork extends the original template with single-file multilingual macros (`\
 Set `\providecommand{\lang}{pt}` in your main `.tex` file or override `\lang` directly from the CLI (run from `resume-general/`):
 
 ```bash
-lualatex -jobname=resume_pt "\def\lang{pt}\input{Ivo_Rosa.tex}"
-lualatex -jobname=resume_en "\def\lang{en}\input{Ivo_Rosa.tex}"
+lualatex -interaction=nonstopmode -halt-on-error Ivo_Rosa.tex
+lualatex -interaction=nonstopmode -halt-on-error "\providecommand{\lang}{en}\input{Ivo_Rosa.tex}"
 ```
+
+This produces `Ivo_Rosa.pdf` (Portuguese) and `_check_en.pdf` (English).
 
 ### Structure (one file per item)
 

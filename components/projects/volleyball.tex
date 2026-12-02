@@ -4,8 +4,8 @@
 } \hfill \href{https://github.com/Ivexx4/Sport_manager}{GitHub} \par
 \textit{Java, Spring Boot, PostgreSQL, React/TypeScript, Docker} \par
 \begin{itemize}
-  \item \setlang{pt}{Implementação de isolamento de dados entre clubes com PostgreSQL Row Level Security, validado por testes automáticos.}%
-        \setlang{en}{Implemented tenant/club data isolation using PostgreSQL Row Level Security, validated by automated tests.}
-  \item \setlang{pt}{Autenticação com JWT e MFA (TOTP) para administradores, limitação de tentativas de login, registo de auditoria, medidas de conformidade RGPD e pipeline de CI/CD.}%
-        \setlang{en}{Added JWT authentication and admin TOTP MFA, login rate limiting, audit logging, GDPR compliance measures, and a CI/CD pipeline.}
+  \item \setlang{pt}{Monólito modular com multitenancy por \texttt{tenant\_id} e PostgreSQL Row Level Security; módulos de atletas (CRUD, documentos com validade e importação CSV), equipas (épocas, escalões e regra federativa FPV), treinos e jogos (sessões, presenças, resultados por set e convocatórias) e financeiro (planos de quotas, cobranças, pagamentos e geração automática de quotas).}%
+        \setlang{en}{Modular monolith with per-\texttt{tenant\_id} multitenancy and PostgreSQL Row Level Security; modules for athletes (CRUD, expiring documents and CSV import), teams (seasons, divisions and FPV federation rules), training and matches (sessions, attendance, results by set and squad call-ups) and financials (fee plans, billing, payments and automatic fee generation).}
+  \item \setlang{pt}{Estatísticas de assiduidade e convocatórias por atleta, alertas por e-mail de caducidade de documentos e notificação de convocatórias; ambiente de desenvolvimento com Docker Compose (PostgreSQL, Mailpit) e Testcontainers.}%
+        \setlang{en}{Per-athlete attendance and call-up statistics, e-mail alerts for document expiry and squad call-up notifications; development environment with Docker Compose (PostgreSQL, Mailpit) and Testcontainers.}
 \end{itemize}

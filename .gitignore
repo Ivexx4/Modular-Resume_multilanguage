@@ -1,6 +1,8 @@
-**/.DS_Store
-.DS_Store
 **/*.log
 **/*.synctex.gz
 **/*.out
 **/*.aux
+**/*.pdf
+**/*.fdb_latexmk
+.DS_Store
+**/.DS_Store
